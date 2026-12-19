@@ -1,1 +1,57 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Oak & Fern fictional landscape design portfolio demonstration by NorthPeakWeb."><title>Contact | Oak &amp; Fern</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f2e9;color:#203d2c;font:16px/1.65 system-ui,sans-serif}a{color:inherit}header,main,footer{max-width:1180px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:650}nav a:hover{text-decoration:underline}.brand{font:700 30px Georgia,serif;letter-spacing:-1px}.label{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.notice{background:#e2e5d6;text-align:center;padding:8px 16px;font-size:12px}.hero{display:grid;grid-template-columns:1fr 1fr;min-height:500px;background:#203d2c;color:#f8f5e9;border-radius:4px;overflow:hidden}.hero>div:first-child{padding:clamp(30px,5vw,68px);align-self:center}.art{display:block;width:100%;height:100%;min-height:270px;object-fit:cover}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.08}h1{font-size:clamp(42px,6vw,78px);letter-spacing:-.045em;margin:18px 0}h2{font-size:clamp(32px,4vw,48px);margin:0 0 24px;letter-spacing:-.035em}h3{font-size:26px;margin:12px 0}.button{display:inline-block;background:#d8e8a9;color:#203d2c;border:0;border-radius:3px;padding:14px 22px;text-decoration:none;font-weight:700;cursor:pointer;font:700 15px system-ui}.section{padding:64px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fffdf8;border:1px solid #dcded1;padding:24px}.card svg{width:100%;height:auto;display:block}.strip{background:#dbe3ce;padding:28px;margin:24px 0;display:flex;gap:28px;justify-content:space-between;flex-wrap:wrap}.muted{color:#596756}.form{display:grid;gap:14px;max-width:680px}input,textarea,select{font:inherit;border:1px solid #a5b1a3;background:white;padding:12px;width:100%;border-radius:3px;color:#203d2c}label{font-weight:650}footer{border-top:1px solid #d1d9ca;font-size:13px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #a27021;outline-offset:3px}@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.section{padding:40px 0}header,main,footer{padding:16px}.hero{min-height:0}}</style></head><body><div class="notice">NorthPeakWeb portfolio · Standard $399 example · fictional business · original illustrative artwork</div><header><a class="brand" href="landscape.html" style="text-decoration:none">oak &amp; fern.</a><nav aria-label="Main navigation"><a href="landscape.html">Home</a><a href="landscape-services.html">Services</a><a href="landscape-projects.html">Projects</a><a href="landscape-contact.html">Contact</a></nav></header><main><section class="section"><span class="label">Start a conversation</span><h1>Tell us about your space.</h1><p>This is a demo inquiry form. It previews an inquiry locally and does not send or store any information.</p><form class="form" id="inquiry"><label>Your name<input name="name" required autocomplete="off"></label><label>Service<select name="service"><option>Garden design</option><option>Landscape care</option><option>Outdoor living</option></select></label><label>Project details<textarea name="details" rows="4" required></textarea></label><button class="button">Preview inquiry</button><output id="result" aria-live="polite"></output></form></section><script>document.getElementById("inquiry").addEventListener("submit",function(e){e.preventDefault();const d=new FormData(this);document.getElementById("result").textContent="Demo inquiry prepared for "+d.get("name")+" — "+d.get("service")+". Nothing was transmitted.";});</script></main><footer>Oak &amp; Fern is a fictional design demonstration. <a href="../index.html">Back to NorthPeakWeb</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore a sample project inquiry | Oak &amp; Fern</title>
+<meta name="description" content="Try a local-only fictional sample landscaping inquiry; nothing is sent, saved or scheduled.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#234936">
+<link rel="stylesheet" href="landscape.css">
+<script src="landscape.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="note-banner">Fictional portfolio demonstration by NorthPeakWeb — no real appointments or quote requests.</div>
+<header><div class="wrap header-inner">
+<a class="brand" href="landscape.html" aria-label="Oak and Fern home"><span aria-hidden="true" class="brand-mark"></span><span><span class="brand-name">Oak &amp; Fern</span><span class="brand-sub">Landscape Design</span></span></a>
+<nav class="primary-nav" aria-label="Main navigation"><a href="landscape.html">Home</a><a href="landscape-about.html">About</a><a href="landscape-services.html">Services</a><a href="landscape-projects.html">Projects</a><a href="landscape-contact.html" aria-current="page">Contact</a></nav>
+<a class="button start" href="landscape-contact.html">Discuss a design</a>
+</div></header>
+<main class="main-content" id="main" tabindex="-1">
+
+<div class="wrap page-header"><p class="eyebrow">Example project inquiry</p><h1>Let’s imagine your outdoor space.</h1><p class="lead">Try the kind of inquiry form a landscape website could provide. For this demo, enter sample information only.</p></div>
+<section class="section rule"><div class="wrap contact-layout">
+<aside class="contact-aside"><h2>Before you begin.</h2><p>This is not an operating landscape company and does not provide quotes, schedule appointments or reply to messages. Try the interface using fictional values only.</p><p>For instance, use <strong>Sample Visitor</strong> and <strong>visitor@example.invalid</strong> for the example fields.</p>
+<figure><img src="assets/oak-courtyard.jpg" alt="Illustration of a paved courtyard with timber pergola, seating and planting beds" width="1280" height="880" loading="lazy" /><figcaption>Original fictional concept illustration.</figcaption></figure>
+</aside>
+<div class="contact-box">
+<h2>Sample inquiry</h2><p class="form-note" id="form-demo-note">Required fields are marked *. Nothing is sent or stored. Enter fictional information only.</p>
+<form id="inquiry-form" aria-describedby="form-demo-note" autocomplete="off">
+<div class="contact-grid">
+<div class="field"><label for="inquiry-name">Sample name *</label><input id="inquiry-name" type="text" autocomplete="off" maxlength="80" required placeholder="Sample Visitor"></div>
+<div class="field"><label for="inquiry-email">Sample email *</label><input id="inquiry-email" type="email" autocomplete="off" maxlength="100" required placeholder="visitor@example.invalid"></div>
+</div>
+<div class="contact-grid">
+<div class="field"><label for="inquiry-service">Service of interest *</label><select id="inquiry-service" required><option value="">Choose a service</option><option value="garden">Garden design</option><option value="outdoor">Outdoor living</option><option value="planting">Planting plans</option><option value="unknown">Not sure yet</option></select></div>
+<div class="field"><label for="inquiry-timeline">Example timing *</label><select id="inquiry-timeline" required><option value="">Choose a timeframe</option><option value="soon">Next 1–3 months</option><option value="season">Next season</option><option value="later">Still exploring</option></select></div>
+</div>
+<div class="field"><label for="inquiry-details">Sample project details (optional)</label><textarea id="inquiry-details" rows="5" maxlength="350" placeholder="Example: a shaded seating area and low-maintenance planting" aria-describedby="details-note"></textarea><small id="details-note">Maximum 350 characters. Do not enter an address or real personal information.</small></div>
+<button id="inquiry-preview" class="button" type="button">Preview example inquiry</button>
+<p class="preview-result" id="preview-result" role="status" aria-live="polite"></p>
+<noscript><p>JavaScript is disabled, so the local preview is unavailable. No information can be submitted.</p></noscript>
+</form>
+</div></div></section>
+
+</main>
+<footer><div class="wrap">
+<div class="footer-top"><div>
+<a class="brand" href="landscape.html" aria-label="Oak and Fern home"><span aria-hidden="true" class="brand-mark"></span><span><span class="brand-name">Oak &amp; Fern</span><span class="brand-sub">Landscape Design</span></span></a>
+<p>A fictional garden design studio made for NorthPeakWeb's Standard website portfolio. All projects and visuals are original concepts, not real jobs.</p>
+</div><nav class="footer-links" aria-label="Footer navigation">
+<a href="landscape.html">Home</a><a href="landscape-about.html">About</a><a href="landscape-services.html">Services</a><a href="landscape-projects.html">Projects</a><a href="landscape-contact.html">Contact</a>
+<a href="../index.html#portfolio">Back to NorthPeakWeb</a></nav></div>
+<div class="footer-end"><span>Oak &amp; Fern · Fictional design concept</span><span>NorthPeakWeb portfolio demo · No real customer data</span></div>
+</div></footer>
+</body>
+</html>
